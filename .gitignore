@@ -1,0 +1,24 @@
+# --- Python / Backend ---
+venv/
+__pycache__/
+*.pyc
+.env
+# Ignore large model files (GitHub limit is 100MB)
+backend/models/*.pth
+backend/models/*.h5
+
+# --- Dataset (VERY IMPORTANT) ---
+# Do not upload 20,000 images to GitHub!
+data/
+*/data/
+
+# --- Frontend (Vite/React) ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.eslintcache
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
+.vscode/
